@@ -5,7 +5,7 @@ Sistema Simples para agendamento financeiro (Transferência Bancária).
 
 Foram utilizadas algumas tecnologias e frameworks do mundo java entre elas:
 
-### Build e Dependcias
+### Build e Dependêcias
 * [Maven](https://pt.wikipedia.org/wiki/Apache_Maven)
 
 ### Teste Unitário
